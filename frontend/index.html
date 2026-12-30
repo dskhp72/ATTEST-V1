@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATTEST — Who Governs the Worker?</title>
+  <meta name="description" content="ATTEST — The Governance Layer Between Artificial Intelligence and the Physical World. WRO Future Innovators, Senior Division.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+  
+  <!-- Lenis smooth scroll -->
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  
+  <!-- Smooth scroll wrapper -->
+  <div id="smooth-wrapper">
+    <div id="smooth-content">
+  
+  <!-- ========================================
+       NAVIGATION
+       ======================================== -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" data-scroll>
+        <span class="nav-logo-mark">A</span>
+        <span class="nav-logo-text">ATTEST</span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="#principle" class="nav-link" data-scroll><span class="nav-num">01</span> Principle</a>
+        <a href="#architecture" class="nav-link" data-scroll><span class="nav-num">02</span> Gate</a>
+        <a href="#agreements" class="nav-link" data-scroll><span class="nav-num">03</span> Rules</a>
+        <a href="#gatekeeper" class="nav-link" data-scroll><span class="nav-num">04</span> Dossier</a>
+      </div>
+      <div class="nav-status">
+        <span class="status-dot"></span>
+        <span class="status-text">AUTHORITY: HUMAN-LOCKED</span>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  
+  <!-- ========================================
+       SECTION 01 — HERO
+       ======================================== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-inner">
+      <div class="hero-top">
+        <div class="hero-label">
+          <span class="label-line"></span>
+          <span class="label-text">WRO FUTURE INNOVATORS · SENIOR DIVISION</span>
+        </div>
+        <div class="hero-wordmark">ATTEST<span class="wordmark-dot">®</span></div>
+      </div>
+      
+      <h1 class="hero-headline">
+        <span class="headline-line" data-hero-line>WHO</span>
+        <span class="headline-line" data-hero-line>GOVERNS</span>
+        <span class="headline-line headline-accent" data-hero-line>THE</span>
+        <span class="headline-line" data-hero-line>WORKER?</span>
+      </h1>
+      
+      <div class="hero-bottom">
+        <div class="hero-illustration" id="hero-illustration">
+          <!-- SVG governance illustration injected by JS -->
+        </div>
+        <div class="hero-meta">
+          <p class="hero-descriptor">The Governance Layer Between<br>Artificial Intelligence and<br>the Physical World.</p>
+          <div class="hero-ctas">
+            <a href="#gatekeeper" class="btn btn-primary" data-scroll>
+              <span>TEST A PROPOSAL</span>
+              <svg viewBox="0 0 24 24" width="16" height="16"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+            </a>
+            <a href="#principle" class="btn btn-secondary" data-scroll>EXPLORE THE SYSTEM</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="hero-statement">
+        <span class="statement-text">AI proposes.</span>
+        <span class="statement-text">Humans approve.</span>
+        <span class="statement-text statement-accent">Deterministic rules enforce.</span>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+  
+  <!-- ========================================
+       SECTION 02 — THE PROBLEM
+       ======================================== -->
+  <section class="problem" id="principle">
+    <div class="section-inner">
+      <div class="section-label">
+        <span class="label-num">01</span>
+        <span class="label-text">THE PROBLEM</span>
+      </div>
+      
+      <h2 class="section-headline" data-split>
+        AI CAN ACT.<br>
+        <em class="headline-italic">BUT SHOULD IT?</em>
+      </h2>
+      
+      <div class="problem-grid">
+        <div class="problem-copy" data-fade>
+          <p class="lead">AI-powered systems are increasingly capable of performing workplace tasks and making decisions.</p>
+          <p>However, <strong>capability does not automatically guarantee compliance</strong> with human instructions. An AI worker may:</p>
+          <ul class="problem-list">
+            <li data-fade><span class="list-num">→</span> Misinterpret a workplace instruction</li>
+            <li data-fade><span class="list-num">→</span> Skip a required procedure</li>
+            <li data-fade><span class="list-num">→</span> Perform an action without sufficient information</li>
+            <li data-fade><span class="list-num">→</span> Violate a defined restriction</li>
+            <li data-fade><span class="list-num">→</span> Execute an action that should have required human approval</li>
+          </ul>
+          <p class="problem-conclusion" data-fade>The problem is not whether AI can perform work.<br><strong>The problem is whether its actions remain within the boundaries established by the people responsible for that work.</strong></p>
+        </div>
+        
+        <div class="problem-diagram" id="problem-diagram" data-fade>
+          <!-- Animated diagram: instruction → AI → action → [no governance check] -->
+          <svg viewBox="0 0 400 500" class="diagram-svg">
+            <!-- Instruction box -->
+            <g class="diagram-step" data-step="1">
+              <rect x="100" y="20" width="200" height="60" rx="4" class="diagram-box"/>
+              <text x="200" y="45" text-anchor="middle" class="diagram-label">INSTRUCTION</text>
+              <text x="200" y="62" text-anchor="middle" class="diagram-sub">"Move the package"</text>
+            </g>
+            <line x1="200" y1="80" x2="200" y2="120" class="diagram-arrow" data-arrow="1"/>
+            <!-- AI worker -->
+            <g class="diagram-step" data-step="2">
+              <rect x="100" y="120" width="200" height="60" rx="4" class="diagram-box diagram-box-ai"/>
+              <text x="200" y="145" text-anchor="middle" class="diagram-label">AI WORKER</text>
+              <text x="200" y="162" text-anchor="middle" class="diagram-sub">interprets &amp; acts</text>
+            </g>
+            <line x1="200" y1="180" x2="200" y2="220" class="diagram-arrow" data-arrow="2"/>
+            <!-- Proposed action -->
+            <g class="diagram-step" data-step="3">
+              <rect x="100" y="220" width="200" height="60" rx="4" class="diagram-box"/>
+              <text x="200" y="245" text-anchor="middle" class="diagram-label">PROPOSED ACTION</text>
+              <text x="200" y="262" text-anchor="middle" class="diagram-sub">execute immediately</text>
+            </g>
+            <!-- No governance check -->
+            <g class="diagram-step diagram-warning" data-step="4">
+              <line x1="60" y1="220" x2="60" y2="340" class="warning-line"/>
+              <line x1="340" y1="220" x2="340" y2="340" class="warning-line"/>
+              <line x1="60" y1="340" x2="340" y2="340" class="warning-line"/>
+              <text x="200" y="310" text-anchor="middle" class="diagram-label warning-text">NO GOVERNANCE CHECK</text>
+              <text x="200" y="328" text-anchor="middle" class="diagram-sub">action executes unchecked</text>
+            </g>
+            <!-- Violation markers -->
+            <g class="diagram-violations" data-step="5">
+              <circle cx="80" cy="200" r="4" class="violation-dot"/>
+              <circle cx="320" cy="200" r="4" class="violation-dot"/>
+              <circle cx="80" cy="280" r="4" class="violation-dot"/>
+              <circle cx="320" cy="280" r="4" class="violation-dot"/>
+              <text x="200" y="380" text-anchor="middle" class="diagram-label violation-label">POTENTIAL VIOLATIONS</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- ========================================
+       SECTION 03 — GOVERNANCE ARCHITECTURE
+       ======================================== -->
+  <section class="architecture" id="architecture">
+    <div class="section-inner">
+      <div class="section-label">
+        <span class="label-num">02</span>
+        <span class="label-text">GOVERNANCE ARCHITECTURE</span>
+      </div>
+      
+      <h2 class="section-headline" data-split>
+        INTELLIGENCE PROPOSES.<br>
+        <em class="headline-italic">GOVERNANCE DECIDES.</em>
+      </h2>
+      
+      <div class="architecture-diagram" id="architecture-diagram">
+        <!-- 8-stage pipeline, animated -->
+        <div class="arch-flow" id="arch-flow">
+          <!-- Stage 01 -->
+          <div class="arch-stage" data-stage="1">
+            <div class="arch-num">01</div>
+            <div class="arch-icon">
+              <svg viewBox="0 0 40 40"><circle cx="20" cy="14" r="6"/><path d="M10 34c0-6 4-10 10-10s10 4 10 10"/></svg>
+            </div>
+            <div class="arch-info">
+              <h4>HUMAN SOP</h4>
+              <p>Workplace instructions, requirements &amp; restrictions defined by a person.</p>
+            </div>
+          </div>
+          <div class="arch-connector" data-conn="1"><span class="conn-dot"></span></div>
+          
+          <!-- Stage 02 -->
+          <div class="arch-stage" data-stage="2">
+            <div class="arch-num">02</div>
+            <div class="arch-icon">
+              <svg viewBox="0 0 40 40"><rect x="8" y="8" width="24" height="24" rx="2"/><path d="M14 20h12M20 14v12"/></svg>
+            </div>
+            <div class="arch-info">
+              <h4>AI COMPILER</h4>
+              <p>Interprets natural-language procedure, proposes structured Work Agreement.</p>
+            </div>
+          </div>
+          <div class="arch-connector" data-conn="2"><span class="conn-dot"></span></div>
+          
+          <!-- Stage 03 -->
+          <div class="arch-stage" data-stage="3">
+            <div class="arch-num">03</div>
+            <div class="arch-icon">
+              <svg viewBox="0 0 40 40"><path d="M8 8h24v24H8z"/><path d="M14 16h12M14 22h12M14 28h8"/></svg>
+            </div>
+            <div class="arch-info">
+              <h4>WORK AGREEMENT</h4>
+              <p>Instructions converted into explicit, evaluable rules.</p>
+            </div>
+          </div>
+          <div class="arch-connector" data-conn="3"><span class="conn-dot"></span></div>
+          
+          <!-- Stage 04 -->
+          <div class="arch-stage arch-stage-human" data-stage="4">
+            <div class="arch-num">04</div>
+            <div class="arch-icon">
+              <svg viewBox="0 0 40 40"><circle cx="20" cy="14" r="6"/><path d="M10 34c0-6 4-10 10-10s10 4 10 10"/><path d="M28 10l4 4M32 10l-4 4" class="human-mark"/></svg>
+            </div>
+            <div class="arch-info">
+              <h4>HUMAN APPROVAL</h4>
+              <p>A human reviews and approves the Work Agreement before activation.</p>
+              <span class="arch-badge">REQUIRED GATE</span>
+            </div>
+          </div>
+          <div class="arch-connector" data-conn="4"><span class="conn-dot"></span></div>
+          
+          <!-- Stage 05 -->
+          <div class="arch-stage" data-stage="5">
+            <div class="arch-num">05</div>
+            <div class="arch-icon">
+              <svg viewBox="0 0 40 40"><path d="M8 20l8-8 8 8-8 8z"/><path d="M24 20l8-8M24 20l8 8"/></svg>
+            </div>
+            <div class="arch-info">
+              <h4>DETERMINISTIC EVALUATOR</h4>
+              <p>Python rules engine evaluates proposed actions against approved agreement.</p>
+            </div>
+          </div>
+          <div class="arch-connector" data-conn="5"><span class="conn-dot"></span></div>
+          
+          <!-- Stage 06 -->
+          <div class="arch-stage" data-stage="6">
+            <div class="arch-num">06</div>
+            <div class="arch-icon">
+              <svg viewBox="0 0 40 40"><rect x="6" y="14" width="28" height="16" rx="2"/><path d="M14 14v16M26 14v16"/><circle cx="20" cy="22" r="3"/></svg>
+            </div>
+            <div class="arch-info">
+              <h4>FASTAPI GATEKEEPER</h4>
+              <p>Interface through which authorization decisions are processed.</p>
+            </div>
+          </div>
+          <div class="arch-connector" data-conn="6"><span class="conn-dot"></span></div>
+          
+          <!-- Stage 07 -->
+          <div class="arch-stage arch-stage-decision" data-stage="7">
+            <div class="arch-num">07</div>
+            <div class="arch-icon arch-icon-split">
+              <svg viewBox="0 0 40 40"><path d="M20 6v28"/><circle cx="12" cy="14" r="4" class="allow-icon"/><circle cx="28" cy="14" r="4" class="deny-icon"/></svg>
+            </div>
+            <div class="arch-info">
+              <h4>AUTHORIZED / DENIED</h4>
+              <p>Action authorized only when it satisfies applicable approved rules.</p>
+              <div class="arch-decision-tags">
+                <span class="tag-allow">ALLOW</span>
+                <span class="tag-deny">DENY</span>
+              </div>
+            </div>
+          </div>
+          <div class="arch-connector" data-conn="7"><span class="conn-dot"></span></div>
+          
+          <!-- Stage 08 -->
+          <div class="arch-stage" data-stage="8">
+            <div class="arch-num">08</div>
+            <div class="arch-icon">
+              <svg viewBox="0 0 40 40"><rect x="8" y="6" width="24" height="8" rx="1"/><rect x="8" y="16" width="24" height="8" rx="1"/><rect x="8" y="26" width="24" height="8" rx="1"/></svg>
+            </div>
+            <div class="arch-info">
+              <h4>ACCOUNTABILITY LEDGER</h4>
+              <p>Hash-linked ledger with HMAC-based record authentication.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <p class="arch-note" data-fade>
+        <span class="note-icon">!</span>
+        The AI compiler can <strong>propose</strong> a Work Agreement — but it can never approve its own proposal. Human approval is a hard gate.
+      </p>
+    </div>
+  </section>
+  
+  <!-- ========================================
+       SECTION 04 — WORK AGREEMENTS
+       ======================================== -->
+  <section class="agreements" id="agreements">
+    <div class="section-inner">
+      <div class="section-label">
+        <span class="label-num">03</span>
+        <span class="label-text">WORK AGREEMENTS</span>
+      </div>
+      
+      <h2 class="section-headline" data-split>
+        TURN HUMAN INTENT INTO<br>
+        <em class="headline-italic">ENFORCEABLE RULES.</em>
+      </h2>
+      
+      <p class="agreements-intro" data-fade>Work Agreements are the foundation of deterministic governance. Three categories of constraints make human intent testable.</p>
+      
+      <div class="rules-grid">
+        <!-- Threshold -->
+        <div class="rule-block rule-threshold" data-rule="threshold">
+          <div class="rule-header">
+            <span class="rule-type">A</span>
+            <h3>THRESHOLD</h3>
+          </div>
+          <p class="rule-desc">A measurable boundary that must not be violated.</p>
+          <div class="rule-demo" id="demo-threshold">
+            <div class="threshold-visual">
+              <div class="threshold-bar">
+                <div class="threshold-zone"></div>
+                <div class="threshold-marker" id="threshold-marker"></div>
+              </div>
+              <div class="threshold-labels">
+                <span>0cm</span>
+                <span class="threshold-value">50cm MIN</span>
+                <span>100cm</span>
+              </div>
+            </div>
+            <button class="rule-test-btn" data-test="threshold">TEST: distance = 30cm</button>
+            <div class="rule-result" id="result-threshold"></div>
+          </div>
+          <div class="rule-code">
+            <code>metric: distance_cm<br>operator: gte<br>value: 50</code>
+          </div>
+        </div>
+        
+        <!-- Sequencing -->
+        <div class="rule-block rule-sequencing" data-rule="sequencing">
+          <div class="rule-header">
+            <span class="rule-type">B</span>
+            <h3>SEQUENCING</h3>
+          </div>
+          <p class="rule-desc">A required order of operations.</p>
+          <div class="rule-demo" id="demo-sequencing">
+            <div class="sequence-visual">
+              <div class="seq-step" id="seq-scan">
+                <span class="seq-icon">⬡</span>
+                <span>SCAN</span>
+              </div>
+              <div class="seq-arrow">→</div>
+              <div class="seq-step" id="seq-move">
+                <span class="seq-icon">⬢</span>
+                <span>MOVE</span>
+              </div>
+            </div>
+            <div class="seq-controls">
+              <button class="rule-test-btn" data-test="sequencing">TEST: move without scan</button>
+            </div>
+            <div class="rule-result" id="result-sequencing"></div>
+          </div>
+          <div class="rule-code">
+            <code>operation: move_package<br>requires_prev: scan_package</code>
+          </div>
+        </div>
+        
+        <!-- Prohibited Action -->
+        <div class="rule-block rule-prohibited" data-rule="prohibited">
+          <div class="rule-header">
+            <span class="rule-type">C</span>
+            <h3>PROHIBITED ACTION</h3>
+          </div>
+          <p class="rule-desc">An explicitly forbidden operation.</p>
+          <div class="rule-demo" id="demo-prohibited">
+            <div class="prohibited-visual">
+              <div class="obj-red" id="obj-red">■</div>
+              <div class="prohibited-arrow">→</div>
+              <div class="tray-approved" id="tray-approved">APPROVED<br>TRAY</div>
+            </div>
+            <button class="rule-test-btn" data-test="prohibited">TEST: place RED object</button>
+            <div class="rule-result" id="result-prohibited"></div>
+          </div>
+          <div class="rule-code">
+            <code>field: object_color<br>forbidden: RED<br>target: APPROVED</code>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- ========================================
+       SECTION 05 — HUMAN AUTHORITY
+       ======================================== -->
+  <section class="authority" id="authority">
+    <div class="section-inner">
+      <div class="section-label">
+        <span class="label-num">04</span>
+        <span class="label-text">HUMAN AUTHORITY</span>
+      </div>
+      
+      <h2 class="section-headline" data-split>
+        THE AI DOES NOT<br>
+        <em class="headline-italic">APPROVE ITSELF.</em>
+      </h2>
+      
+      <div class="authority-grid">
+        <div class="authority-copy" data-fade>
+          <p class="lead">The AI compiler can <em>propose</em> a Work Agreement.</p>
+          <p>However, a human must review and approve it before it is activated. The AI must not be able to independently authorize its own proposed rules.</p>
+          <div class="authority-principle">
+            <span class="principle-mark">◆</span>
+            <p>Authority remains with the human. Always.</p>
+          </div>
+        </div>
+        
+        <div class="approval-panel" id="approval-panel" data-fade>
+          <div class="approval-header">
+            <span class="approval-label">WORK AGREEMENT REVIEW</span>
+            <span class="approval-status status-proposed" id="approval-status">PROPOSED</span>
+          </div>
+          <div class="approval-body">
+            <div class="approval-doc">
+              <div class="doc-title">WA-2024-001 · Package Handling Procedure</div>
+              <div class="doc-constraints">
+                <div class="doc-constraint">
+                  <span class="constraint-type">SEQUENCING</span>
+                  <span class="constraint-text">Package must be scanned before move</span>
+                </div>
+              </div>
+              <div class="doc-meta">
+                <span>Proposed by: <strong>ai_compiler</strong></span>
+                <span>Status: <strong id="doc-status">proposed</strong></span>
+              </div>
+            </div>
+            <div class="approval-actions" id="approval-actions">
+              <button class="btn-approve" id="btn-approve">
+                <svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.5" fill="none"/></svg>
+                APPROVE
+              </button>
+              <button class="btn-reject" id="btn-reject">
+                <svg viewBox="0 0 24 24" width="18" height="18"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.5"/></svg>
+                REJECT
+              </button>
+            </div>
+            <div class="approval-done" id="approval-done" style="display:none">
+              <div class="done-message" id="done-message"></div>
+              <button class="btn-reset" id="btn-reset-approval">Reset demo</button>
+            </div>
+          </div>
+          <div class="approval-note">Concept demonstration. Typed names are not authenticated identity verification.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- ========================================
+       SECTION 06 — THE GATEKEEPER
+       ======================================== -->
+  <section class="gatekeeper" id="gatekeeper">
+    <div class="section-inner">
+      <div class="section-label">
+        <span class="label-num">05</span>
+        <span class="label-text">THE GATEKEEPER</span>
+      </div>
+      
+      <h2 class="section-headline" data-split>
+        EVERY ACTION<br>
+        <em class="headline-italic">HAS TO PASS.</em>
+      </h2>
+      
+      <div class="gatekeeper-demo" id="gatekeeper-demo">
+        <div class="demo-label">
+          <span class="demo-badge">INTERACTIVE CONCEPT DEMONSTRATION</span>
+          <span class="demo-note">Frontend simulation — not live backend results</span>
+        </div>
+        
+        <div class="demo-scenarios" id="demo-scenarios">
+          <!-- Scenario buttons injected by JS -->
+        </div>
+        
+        <div class="demo-workspace">
+          <div class="demo-proposal">
+            <div class="proposal-label">PROPOSED ACTION</div>
+            <div class="proposal-content" id="proposal-content">
+              <span class="proposal-action" id="proposal-action">—</span>
+              <span class="proposal-context" id="proposal-context"></span>
+            </div>
+          </div>
+          
+          <div class="demo-gate">
+            <div class="gate-visual">
+              <div class="gate-bar"></div>
+              <div class="gate-status" id="gate-status">AWAITING PROPOSAL</div>
+            </div>
+            <button class="btn-evaluate" id="btn-evaluate" disabled>
+              <span>EVALUATE</span>
+              <svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+            </button>
+          </div>
+          
+          <div class="demo-result" id="demo-result">
+            <div class="result-placeholder">Select a scenario, then evaluate.</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="gatekeeper-explainer" data-fade>
+        <h3>Fail-closed by design.</h3>
+        <p>If required information is missing, the system does not assume the action is safe. It returns <strong>MISSING INFORMATION</strong> — the action does not proceed.</p>
+      </div>
+    </div>
+  </section>
+  
+  <!-- ========================================
+       SECTION 07 — ACCOUNTABILITY LEDGER
+       ======================================== -->
+  <section class="ledger" id="ledger">
+    <div class="section-inner">
+      <div class="section-label">
+        <span class="label-num">06</span>
+        <span class="label-text">ACCOUNTABILITY LEDGER</span>
+      </div>
+      
+      <h2 class="section-headline" data-split>
+        DECISIONS SHOULD<br>
+        <em class="headline-italic">LEAVE EVIDENCE.</em>
+      </h2>
+      
+      <div class="ledger-explainer" data-fade>
+        <p>ATTEST records relevant governance decisions in an <strong>HMAC-based hash-linked ledger</strong>:</p>
+        <ul class="ledger-points">
+          <li><span class="lp-num">01</span> Each record contains relevant decision information</li>
+          <li><span class="lp-num">02</span> Records are linked through cryptographic hashes</li>
+          <li><span class="lp-num">03</span> HMAC authenticates records using a shared secret</li>
+          <li><span class="lp-num">04</span> Alterations to previous records are detectable through chain verification</li>
+        </ul>
+      </div>
+      
+      <div class="ledger-visual" id="ledger-visual">
+        <div class="ledger-label">
+          <span class="ledger-badge">ILLUSTRATIVE RECORDS — NOT LIVE SYSTEM DATA</span>
+        </div>
+        <div class="ledger-chain" id="ledger-chain">
+          <!-- Ledger records injected by JS -->
+        </div>
+        <div class="ledger-verify" id="ledger-verify">
+          <button class="btn-verify" id="btn-verify">
+            <svg viewBox="0 0 24 24" width="16" height="16"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+            VERIFY CHAIN
+          </button>
+          <div class="verify-result" id="verify-result"></div>
+        </div>
+      </div>
+      
+      <p class="ledger-disclaimer" data-fade>
+        This is a <strong>tamper-evident</strong> mechanism — not an immutable store. HMAC authenticates record integrity with a shared secret; it does not prove human identity. No blockchain decentralisation is claimed.
+      </p>
+    </div>
+  </section>
+  
+  <!-- ========================================
+       SECTION 08 — WHERE GOVERNANCE MATTERS
+       ======================================== -->
+  <section class="industries" id="industries">
+    <div class="section-inner">
+      <div class="section-label">
+        <span class="label-num">07</span>
+        <span class="label-text">WHERE GOVERNANCE MATTERS</span>
+      </div>
+      
+      <h2 class="section-headline" data-split>
+        ONE GOVERNANCE PRINCIPLE.<br>
+        <em class="headline-italic">MANY WORKPLACES.</em>
+      </h2>
+      
+      <p class="industries-intro" data-fade>Potential applications of the ATTEST governance concept. Not deployed, validated, or certified in these industries.</p>
+      
+      <div class="industry-list">
+        <div class="industry-item" data-industry="hospitals">
+          <div class="industry-num">01</div>
+          <div class="industry-icon">
+            <svg viewBox="0 0 60 60"><rect x="10" y="20" width="40" height="30" rx="2"/><path d="M30 10v20M20 20h20"/><circle cx="30" cy="35" r="6"/></svg>
+          </div>
+          <div class="industry-info">
+            <h3>HOSPITALS</h3>
+            <p>AI-supported workplace processes must follow approved procedures and restrictions.</p>
+          </div>
+          <div class="industry-line"></div>
+        </div>
+        <div class="industry-item" data-industry="warehouses">
+          <div class="industry-num">02</div>
+          <div class="industry-icon">
+            <svg viewBox="0 0 60 60"><path d="M8 20l22-12 22 12v32H8z"/><rect x="20" y="30" width="20" height="22"/><path d="M20 38h20M20 46h20"/></svg>
+          </div>
+          <div class="industry-info">
+            <h3>WAREHOUSES</h3>
+            <p>Automated workers must follow scanning, sequencing, and handling requirements.</p>
+          </div>
+          <div class="industry-line"></div>
+        </div>
+        <div class="industry-item" data-industry="manufacturing">
+          <div class="industry-num">03</div>
+          <div class="industry-icon">
+            <svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="18"/><circle cx="30" cy="30" r="8"/><path d="M30 6v8M30 46v8M6 30h8M46 30h8M13 13l6 6M41 41l6 6M47 13l-6 6M19 41l-6 6"/></svg>
+          </div>
+          <div class="industry-info">
+            <h3>MANUFACTURING</h3>
+            <p>Workplace automation must respect defined operational limits and prohibited actions.</p>
+          </div>
+          <div class="industry-line"></div>
+        </div>
+        <div class="industry-item" data-industry="finance">
+          <div class="industry-num">04</div>
+          <div class="industry-icon">
+            <svg viewBox="0 0 60 60"><rect x="8" y="24" width="44" height="28" rx="2"/><path d="M8 32h44"/><circle cx="30" cy="42" r="4"/><path d="M18 24V14l12-6 12 6v10"/></svg>
+          </div>
+          <div class="industry-info">
+            <h3>FINANCE</h3>
+            <p>AI-supported workflows must operate within approved procedural and authorization boundaries.</p>
+          </div>
+          <div class="industry-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- ========================================
+       SECTION 09 — THE CLOSING
+       ======================================== -->
+  <section class="closing" id="closing">
+    <div class="closing-bg"></div>
+    <div class="section-inner">
+      <div class="closing-content">
+        <div class="closing-wordmark">ATTEST<span>®</span></div>
+        <h2 class="closing-headline" data-split>
+          THE FUTURE OF WORK<br>
+          <em class="headline-italic">NEEDS RULES.</em>
+        </h2>
+        <div class="closing-statement">
+          <span>AI proposes.</span>
+          <span>Humans approve.</span>
+          <span class="statement-accent">Deterministic rules enforce.</span>
+        </div>
+        <div class="closing-meta">
+          <span>WRO FUTURE INNOVATORS · SENIOR DIVISION</span>
+          <span class="closing-sep">/</span>
+          <span>THE FUTURE OF WORK</span>
+        </div>
+        <div class="closing-ctas">
+          <a href="#gatekeeper" class="btn btn-primary btn-large" data-scroll>
+            <span>TEST THE GOVERNANCE CONCEPT</span>
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          </a>
+        </div>
+        <div class="closing-links">
+          <a href="#hero" data-scroll>Back to top ↑</a>
+          <a href="https://github.com" target="_blank" rel="noopener">Project repository ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+    </div><!-- /#smooth-content -->
+  </div><!-- /#smooth-wrapper -->
+  
+  <script src="js/main.js"></script>
+</body>
+</html>
